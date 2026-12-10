@@ -26,3 +26,8 @@ node test.js       # engine checks, no key needed
 
 The statement does not say how several matched rules combine. We take the strictest
 decision (DECLINE > HOLD > APPROVE) and the reasons of the rules with that decision.
+
+## AI assistants used
+
+- **Claude Code** (Anthropic): coding assistant for building, testing and deploying this service.
+- **Google Gemini API**: used at runtime only, to translate the English rule texts into JSON conditions (`compiler.js`). It makes no decisions.
